@@ -48,7 +48,3 @@ Number the sectors 0 through 5 clockwise, starting at 0°. Before the turn, sect
 ## Around my GitHub
 
 <a href="https://github.com/grammerpro?tab=repositories"><img src="assets/languages.svg" width="100%" alt="Public repositories grouped by primary language. Browse the repositories."></a>
-
-<a href="https://github.com/grammerpro/calendar-art-2026"><img src="assets/flight.svg" width="100%" alt="An orange paper plane following a trail across my generated calendar artwork."></a>
-
-<sub>The flight path uses my <a href="https://github.com/grammerpro/calendar-art-2026">generated calendar art</a>. The tiles are decorative.</sub>
